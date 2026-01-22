@@ -29,13 +29,10 @@ const server = http.createServer(app);
 
 initSocket(server);
 
-server.listen(4000, () => {
-  console.log('🚀 Server + Socket running on port 3000');
-});
 
 
 // Start server
-app.listen(PORT, () => {
+server.listen(PORT, () => {
   console.log(`
     Server running at http://localhost:${PORT}
     `);

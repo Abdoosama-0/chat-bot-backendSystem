@@ -39,10 +39,6 @@ console.log("Received token:", token);
     console.log('🟢 User connected:', socket.id );
     console.log('🟢 username:', socket.user.username );
 
-    // socket.on('join', (userId: number) => {
-    //   socket.join(`user:${userId}`);
-    //   console.log(`User ${userId} joined personal room`);
-    // });
 
 
     socket.on('disconnect', () => {
