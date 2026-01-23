@@ -128,9 +128,9 @@ export const login = async (req: Request, res: Response) => {
     }
     const payload = { userId: user.id, email: user.email, username: user.username };
     const secret = process.env.JWT_SECRET as string;
-    const options = { expiresIn: '1h' }as const;
+  
 
-      const token = jwt.sign(payload, secret, options);
+      const token = jwt.sign(payload, secret);
 
 
     return res.json({
